@@ -1,0 +1,71 @@
+
+@import "tailwindcss";
+
+html{
+  scroll-behavior: smooth;
+}
+
+/* mobile px-10 
+      for md px-20
+      for lg px-40
+      for xl px-50 */
+
+
+.bg-dot {
+  background-image: radial-gradient(circle, rgba(255,255,255,0.15) 1px, transparent 1px);
+  background-size: 30px 30px;
+}
+
+
+
+.bg-grid-dark {
+  background-image:
+    linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+    linear-gradient(to right, rgba(255,255,255,0.04) 1px, transparent 1px);
+  background-size: 90px 90px;
+}
+
+.bg-glow {
+  background: radial-gradient(
+    circle at 30% 40%,
+    rgba(0, 255, 255, 0.12),
+    transparent 45%
+  );
+}
+
+
+.border-glow{
+  border-color: cyan;
+}
+
+.hover-card {
+  transition: all 0.3s ease;
+}
+
+.hover-card:hover {
+  /* transform: translateY(-8px); */
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  background-color: rgb(32, 32, 32);
+  opacity: 0.8;
+}
+
+.hover-project{
+  transition: all 0.3s ease;
+}
+
+.hover-project:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  background-color: rgb(28, 27, 27);
+  /* opacity: 0.9; */
+}
+
+/* index.css */
+.hide-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.hide-scroll {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
